@@ -1,7 +1,7 @@
 # Experience
 - company: "University of Illinois Chicago"
   position: "Spatial Transcriptomics in MED12/HMGA2 Fibroids (Collaboration with Northwestern)"
-  duration: "2025 – present"
+  duration: "2025 – 2026"
   summary: >
     Discovered tumor-specific signaling rewiring and ligand-receptor interactions, highlighting genetic subtype–specific pathways.
     <ul class="resume-item-list">
@@ -64,7 +64,7 @@
 
 - company: ""
   position: "PhD Candidate — RAGulate: Retrieval-Augmented Generation for Literature-Guided Genomics"
-  duration: "2025 – present"
+  duration: "2025 – 2026"
   summary: >
     Designed RAGulate to mine literature and validate TF-target predictions by integrating LLMs with regulatory priors.
     <ul class="resume-item-list">
