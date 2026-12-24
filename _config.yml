@@ -14,7 +14,7 @@ resume_name:                    "Mehrdad Zandigohar"
 resume_title:                   "Computational Biologist | AI for Genomics"
 
 # used for the contact button in _layouts/resume.html
-resume_contact_email:           "mzandi2@uic.edu"
+resume_contact_email:           ""
 
 # the next two items are used for schema itemprops in _layouts/resume.html
 resume_contact_address:         "UIC Biomedical Engineering (MC 563), 820 S. Wood St., CSN W125"
